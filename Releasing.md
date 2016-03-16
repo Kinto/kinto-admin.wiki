@@ -5,4 +5,5 @@
 5. Push the tag with `git push origin vX.X.X`;
 6. Publish to the github pages with `npm run publish-to-gh-pages`;
 7. Publish the package to npm with `npm publish`;
-8. Done.
+8. Draft a new release with the changelog;
+9. Done.
